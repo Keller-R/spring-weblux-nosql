@@ -1,0 +1,10 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: spring-webflux-nosql
+  data:
+    mongodb:
+      database: 15_keller_rejas
+      uri: mongodb+srv://kellerrejas_db_user:rDFIJ2aX3aTdgSIn@mycluster.bee1ylw.mongodb.net/?appName=MyCluster
